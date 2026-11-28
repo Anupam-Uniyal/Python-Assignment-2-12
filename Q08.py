@@ -1,0 +1,7 @@
+# Q08: Swap two numbers using arithmetic operators
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+a = a + b
+b = a - b
+a = a - b
+print("After swapping:", a, b)
